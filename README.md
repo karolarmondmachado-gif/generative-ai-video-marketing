@@ -14,7 +14,7 @@ Desenvolvi um conceito de vídeo alinhado à comunicação da TreeActiv, utiliza
 ## 🚀 Resultados
 O resultado foi um vídeo gerado por IA em português, demonstrando o potencial dessa tecnologia na produção de conteúdos para marcas e redes sociais.
 
-[Assista ao vídeo do projeto](./treeactiv-ai-video.mp4)
+[Assista ou baixe o vídeo do projeto](https://github.com/karolarmondmachado-gif/generative-ai-video-marketing/raw/refs/heads/main/gemini_generated_video_dc847624.mp4)
 
 ## 💭 Reflexão
 Como profissional de marketing e direção criativa em constante aprendizado na área de tecnologia, acredito que a inteligência artificial amplia nossas possibilidades criativas. O desafio de produzir conteúdos naturais e autênticos com IA reforça a importância do olhar humano, da direção criativa e da engenharia de prompts.
